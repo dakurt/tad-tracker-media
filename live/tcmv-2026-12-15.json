@@ -1,13 +1,13 @@
 {
  "active": true,
- "state": "",
- "label": "EU-Abstimmung · TCMV heute",
- "labelEn": "EU vote · TCMV today",
- "headline": "Heute 10:40 Uhr: TAD im EU-Ausschuss",
- "headlineEn": "Today 10:40: TAD at the EU committee",
- "sub": "Abstimmung möglich, nicht sicher. Wir aktualisieren, sobald ein Ergebnis belegt ist.",
- "subEn": "A vote is possible, not certain. We update as soon as a result is confirmed.",
- "updated": "2026-12-15T09:45:32Z",
+ "state": "yes",
+ "label": "EU-Abstimmung · Ergebnis",
+ "labelEn": "EU vote · result",
+ "headline": "Ja! EU-Staaten stimmen für Tesla Assisted Driving",
+ "headlineEn": "Yes! EU countries vote to approve Tesla Assisted Driving",
+ "sub": "Laut Tesla (via Reuters) haben die EU-Staaten im Ausschuss für die EU-weite Zulassung gestimmt. Als Nächstes muss die EU-Kommission den Beschluss formell annehmen, danach kommt das Software-Update.",
+ "subEn": "According to Tesla (via Reuters), EU countries voted in the committee for EU-wide approval. Next, the Commission must formally adopt the decision, then the software update follows.",
+ "updated": "2026-12-15T10:40:54Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
@@ -28,6 +28,14 @@
    "time": "2026-12-15T09:40:00Z",
    "text": "10:40 Uhr: Die Sitzung zu TAD hat begonnen. Noch kein Ergebnis.",
    "textEn": "10:40: The TAD session has started. No result yet."
+  },
+  {
+   "time": "2026-12-15T10:40:54Z",
+   "text": "Ja: Laut Tesla haben die EU-Staaten für die EU-weite Zulassung von Tesla Assisted Driving gestimmt. Die genaue Stimmverteilung ist noch nicht bekannt. Als Nächstes: Beschluss der Kommission, dann Update per Software.",
+   "textEn": "Yes: according to Tesla, EU countries voted to approve Tesla Assisted Driving EU-wide. The exact vote split is not known yet. Next: the Commission's decision, then the software update.",
+   "url": "https://www.marketscreener.com/",
+   "source": "Reuters via MarketScreener",
+   "sourceEn": "Reuters via MarketScreener"
   }
  ]
 }
