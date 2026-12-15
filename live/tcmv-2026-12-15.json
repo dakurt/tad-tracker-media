@@ -7,7 +7,7 @@
  "headlineEn": "Yes! EU countries vote to approve Tesla Assisted Driving",
  "sub": "Laut Tesla (via Reuters) haben die EU-Staaten im Ausschuss für die EU-weite Zulassung gestimmt. Als Nächstes muss die EU-Kommission den Beschluss formell annehmen, danach kommt das Software-Update.",
  "subEn": "According to Tesla (via Reuters), EU countries voted in the committee for EU-wide approval. Next, the Commission must formally adopt the decision, then the software update follows.",
- "updated": "2026-12-15T11:01:20Z",
+ "updated": "2026-12-15T13:01:37Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
@@ -44,6 +44,14 @@
    "url": "https://live.euronext.com/en/financial-news/eu-countries-approve-tesla-assisted-driving-across-europe",
    "source": "Reuters",
    "sourceEn": "Reuters"
+  },
+  {
+   "time": "2026-12-15T13:01:37Z",
+   "text": "Offiziell bestätigt: Ein Sprecher der EU-Kommission sagte Bloomberg, eine qualifizierte Mehrheit der Staaten habe TAD unterstützt. Gilt nur für Autos mit HW4/AI4, HW3 bleibt außen vor.",
+   "textEn": "Officially confirmed: a European Commission spokesperson told Bloomberg that a qualified majority of member states backed TAD. Only HW4/AI4 cars, HW3 is not included.",
+   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+   "source": "Electrek",
+   "sourceEn": "Electrek"
   }
  ]
 }
