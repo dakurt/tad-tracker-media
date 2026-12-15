@@ -1,14 +1,23 @@
 {
- "active": false,
+ "active": true,
  "state": "",
  "label": "EU-Abstimmung · TCMV heute",
  "labelEn": "EU vote · TCMV today",
  "headline": "Heute 10:40 Uhr: TAD im EU-Ausschuss",
  "headlineEn": "Today 10:40: TAD at the EU committee",
- "sub": "Abstimmung möglich, nicht sicher. Wir aktualisieren, sobald es belegt ist.",
- "subEn": "A vote is possible, not certain. We update as soon as it's confirmed.",
- "updated": null,
+ "sub": "Abstimmung möglich, nicht sicher. Wir aktualisieren, sobald ein Ergebnis belegt ist.",
+ "subEn": "A vote is possible, not certain. We update as soon as a result is confirmed.",
+ "updated": "2026-12-15T06:01:01Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
- "entries": []
+ "entries": [
+  {
+   "time": "2026-12-15T06:00:57Z",
+   "text": "Guten Morgen! Tagesordnungspunkt 4 der TCMV-Sitzung, 10:40–11:10 Uhr: Tesla Assisted Driving, „mit möglicher Abstimmung“. Nötig für ein Ja: 15 von 27 Staaten mit 65 % der EU-Bevölkerung.",
+   "textEn": "Good morning! Item 4 of today's TCMV meeting, 10:40–11:10: Tesla Assisted Driving, \"with possible vote\". A yes needs 15 of 27 states with 65% of the EU population.",
+   "url": "https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf",
+   "source": "Tagesordnung",
+   "sourceEn": "Agenda"
+  }
+ ]
 }
