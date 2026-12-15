@@ -7,7 +7,7 @@
  "headlineEn": "Yes! EU countries vote to approve Tesla Assisted Driving",
  "sub": "Laut Tesla (via Reuters) haben die EU-Staaten im Ausschuss für die EU-weite Zulassung gestimmt. Als Nächstes muss die EU-Kommission den Beschluss formell annehmen, danach kommt das Software-Update.",
  "subEn": "According to Tesla (via Reuters), EU countries voted in the committee for EU-wide approval. Next, the Commission must formally adopt the decision, then the software update follows.",
- "updated": "2026-12-15T13:01:37Z",
+ "updated": "2026-12-15T14:30:44Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
@@ -52,6 +52,14 @@
    "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
    "source": "Electrek",
    "sourceEn": "Electrek"
+  },
+  {
+   "time": "2026-12-15T14:30:44Z",
+   "text": "Wann geht es los? Laut Electric Vehicles wird der formelle Beschluss der Kommission im Januar erwartet. Kritik kommt vom Verkehrssicherheitsrat ETSC: Die RDW habe ihre Testkriterien und Daten nicht veröffentlicht.",
+   "textEn": "When does it start? According to Electric Vehicles, the Commission's formal decision is expected in January. Criticism comes from the safety council ETSC: the RDW has not published its test criteria and data.",
+   "url": "https://eletric-vehicles.com/tesla/tesla-fsd-eu-decision-due-in-january-as-safety-group-slams-approval/",
+   "source": "Electric Vehicles",
+   "sourceEn": "Electric Vehicles"
   }
  ]
 }
