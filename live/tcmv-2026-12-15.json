@@ -7,7 +7,7 @@
  "headlineEn": "Today 10:40: TAD at the EU committee",
  "sub": "Abstimmung möglich, nicht sicher. Wir aktualisieren, sobald ein Ergebnis belegt ist.",
  "subEn": "A vote is possible, not certain. We update as soon as a result is confirmed.",
- "updated": "2026-12-15T09:30:39Z",
+ "updated": "2026-12-15T09:45:32Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
@@ -23,6 +23,11 @@
    "time": "2026-12-15T09:30:39Z",
    "text": "In zehn Minuten geht's los: Um 10:40 Uhr kommt TAD im Ausschuss dran, 30 Minuten sind angesetzt. Die Stimmen sind vertraulich, erste Hinweise kommen oft über nationale Ministerien. Wir melden das Ergebnis erst, wenn es belegt ist.",
    "textEn": "Ten minutes to go: TAD is up at 10:40, with a 30-minute slot. Votes are confidential, and first signals often come via national ministries. We report the result only once it's confirmed."
+  },
+  {
+   "time": "2026-12-15T09:40:00Z",
+   "text": "10:40 Uhr: Die Sitzung zu TAD hat begonnen. Noch kein Ergebnis.",
+   "textEn": "10:40: The TAD session has started. No result yet."
   }
  ]
 }
