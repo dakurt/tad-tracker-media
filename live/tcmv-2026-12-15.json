@@ -7,7 +7,7 @@
  "headlineEn": "Yes! EU countries vote to approve Tesla Assisted Driving",
  "sub": "Laut Tesla (via Reuters) haben die EU-Staaten im Ausschuss für die EU-weite Zulassung gestimmt. Als Nächstes muss die EU-Kommission den Beschluss formell annehmen, danach kommt das Software-Update.",
  "subEn": "According to Tesla (via Reuters), EU countries voted in the committee for EU-wide approval. Next, the Commission must formally adopt the decision, then the software update follows.",
- "updated": "2026-12-15T18:02:13Z",
+ "updated": "2026-12-16T07:03:04Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
@@ -65,6 +65,11 @@
    "time": "19:45",
    "text": "Tagesfazit: Die Staaten haben Ja gesagt. Nächster Schritt ist der formelle Kommissionsbeschluss, erwartet im Januar. Danach will Tesla ausrollen. Wir halten euch hier und auf X auf dem Laufenden.",
    "textEn": "Wrap-up: member states said yes. Next step is the formal Commission decision, expected in January. Tesla plans to roll out after that. We'll keep you posted here and on X."
+  },
+  {
+   "time": "08:20",
+   "text": "16.12.: Laut Reuters hat Tesla für das Ja den Tempo-Aufschlag von +50 % auf +10 % gesenkt und die Fahrerüberwachung verschärft. Abo laut Reuters 99 €/Monat. Kommissionsbeschluss bis Ende Januar erwartet.",
+   "textEn": "16 Dec: Per Reuters, Tesla cut the speed offset from +50% to +10% and tightened driver monitoring to win the yes. Subscription per Reuters: €99/month. Commission decision expected by end of January."
   }
  ]
 }
