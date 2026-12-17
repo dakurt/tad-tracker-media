@@ -1,5 +1,5 @@
 {
- "active": true,
+ "active": false,
  "state": "yes",
  "label": "EU-Abstimmung · Ergebnis",
  "labelEn": "EU vote · result",
@@ -7,7 +7,7 @@
  "headlineEn": "Yes! EU countries vote to approve Tesla Assisted Driving",
  "sub": "Laut Tesla (via Reuters) haben die EU-Staaten im Ausschuss für die EU-weite Zulassung gestimmt. Als Nächstes muss die EU-Kommission den Beschluss formell annehmen, danach kommt das Software-Update.",
  "subEn": "According to Tesla (via Reuters), EU countries voted in the committee for EU-wide approval. Next, the Commission must formally adopt the decision, then the software update follows.",
- "updated": "2026-12-16T07:03:04Z",
+ "updated": "2026-12-17T08:00:31Z",
  "link": "/szenarien-eu-abstimmung.html",
  "linkEn": "/en/eu-vote-scenarios.html",
  "entries": [
